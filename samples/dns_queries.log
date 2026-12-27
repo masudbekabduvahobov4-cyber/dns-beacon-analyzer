@@ -1,1 +1,5 @@
-
+192.168.1.15 update-check-01.example-cdn.xyz
+192.168.1.15 a9f8c7d6e5b4a3928172635443322110.tunnel-test.invalid
+192.168.1.15 a9f8c7d6e5b4a3928172635443322111.tunnel-test.invalid
+192.168.1.15 a9f8c7d6e5b4a3928172635443322112.tunnel-test.invalid
+192.168.1.15 mail.google.com
