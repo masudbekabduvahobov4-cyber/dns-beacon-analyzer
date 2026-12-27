@@ -1,2 +1,8 @@
 # dns-beacon-analyzer
-Python script to detect repeated DNS queries and long subdomain labels in lab logs (beaconing and DNS tunneling triage).
+
+Lightweight Python script to spot repeated DNS queries and unusually long subdomain labels in lab logs (potential beaconing or DNS tunneling indicators).
+
+## Usage
+```bash
+python analyzer.py samples/dns_queries.log
+```
